@@ -16,7 +16,7 @@
     { "group": "Make the filling", "text": "Slice the onion. Heat a little oil in a large pan over medium-low heat, add the onion, and cook it, stirring often, for 20 to 25 minutes until soft and golden brown." },
     { "group": "Make the filling", "text": "Add the turkey. If it is ground, break it up with a spoon as it cooks. If it is not, cut it into small pieces before it goes in the pan. Cook until there is no pink left." },
     { "group": "Make the filling", "text": "Add the carrot pieces and the gravy and cook for a few more minutes, stirring, until the carrot softens a little. Let the filling cool for a few minutes." },
-    { "group": "Fill the empanadas", "text": "Put a spoonful of filling in the middle of each round of dough and top it with cheese." },
+    { "group": "Fill the empanadas", "text": "Spoon some filling onto one half of each round of dough, leaving a border around the edge. Use less for a small empanada and more for a big one, but not so much that it will not close. Top the filling with cheese." },
     { "group": "Fill the empanadas", "text": "Fold the dough over the filling and press the edges together to close and seal each empanada." },
     { "group": "Bake (oven dough)", "text": "Heat the oven to 400°F. Put the empanadas on a lined baking sheet and bake for 20 to 25 minutes, until golden brown." },
     { "group": "Fry (fry dough)", "text": "Heat about 2 inches of oil in a deep pan to 350°F. Fry a few empanadas at a time for 3 to 4 minutes per side, until golden brown. Drain them on paper towels." }
@@ -38,7 +38,7 @@
       { "group": "Prepara el relleno", "text": "Corta la cebolla en pluma. Calienta un poco de aceite en una sartén grande a fuego medio-bajo, agrega la cebolla y cocínala, revolviendo seguido, de 20 a 25 minutos hasta que esté blanda y dorada." },
       { "group": "Prepara el relleno", "text": "Agrega el pavo. Si es molido, desmenúzalo con una cuchara mientras se cocina. Si no, pícalo en trozos pequeños antes de echarlo a la sartén. Cocina hasta que no quede nada rosado." },
       { "group": "Prepara el relleno", "text": "Agrega la zanahoria y la salsa gravy y cocina unos minutos más, revolviendo, hasta que la zanahoria se ablande un poco. Deja enfriar el relleno por unos minutos." },
-      { "group": "Arma las empanadas", "text": "Pon una cucharada de relleno en el centro de cada disco de masa y cúbrelo con queso." },
+      { "group": "Arma las empanadas", "text": "Pon relleno sobre una mitad de cada disco de masa, dejando un borde libre. Usa menos para una empanada pequeña y más para una grande, pero no tanto como para que no se pueda cerrar. Cubre el relleno con queso." },
       { "group": "Arma las empanadas", "text": "Dobla la masa sobre el relleno y presiona los bordes para cerrar y sellar cada empanada." },
       { "group": "Hornea (masa de horno)", "text": "Precalienta el horno a 200 °C. Pon las empanadas en una bandeja con papel para hornear y hornea de 20 a 25 minutos, hasta que estén doradas." },
       { "group": "Fríe (masa para freír)", "text": "Calienta unos 5 cm de aceite en una olla honda a 175 °C. Fríe unas pocas empanadas a la vez, de 3 a 4 minutos por lado, hasta que estén doradas. Escúrrelas sobre papel absorbente." }
