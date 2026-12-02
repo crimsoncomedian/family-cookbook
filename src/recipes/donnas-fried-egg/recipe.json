@@ -4,7 +4,7 @@
   "categories": ["main"],
   "ingredients": [
     { "quantity": "1", "item": "egg" },
-    { "quantity": "1", "unit": "teaspoon", "item": "butter" }
+    { "quantity": "½", "unit": "tablespoon", "item": "butter" }
   ],
   "steps": [
     "Put a frying pan on the stove over medium-low heat.",
@@ -18,7 +18,7 @@
     "title": "Huevo frito de Donna",
     "ingredients": [
       { "quantity": "1", "item": "huevo" },
-      { "quantity": "1", "unit": "cucharadita", "item": "mantequilla" }
+      { "quantity": "½", "unit": "cucharada", "item": "mantequilla" }
     ],
     "steps": [
       "Pon una sartén en la cocina a fuego medio-bajo.",
