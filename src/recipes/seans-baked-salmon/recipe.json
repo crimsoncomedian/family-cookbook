@@ -1,0 +1,38 @@
+{
+  "title": "Sean's Baked Salmon",
+  "contributor": "Sean",
+  "categories": ["main"],
+  "ingredients": [
+    { "item": "salmon" },
+    { "quantity": "2", "unit": "tablespoons", "item": "soy sauce" },
+    { "quantity": "1", "unit": "tablespoon", "item": "olive oil" },
+    { "quantity": "2", "unit": "tablespoons", "item": "honey mustard" }
+  ],
+  "steps": [
+    "Heat the oven to 400°F.",
+    "Line a baking sheet with foil or parchment paper and lay the salmon on it, skin side down.",
+    "In a small bowl, stir the soy sauce, olive oil, and honey mustard together.",
+    "Spoon the sauce over the salmon.",
+    "Bake for 12 to 15 minutes, until the salmon flakes easily with a fork.",
+    "Let it rest for a couple of minutes, then serve."
+  ],
+  "es": {
+    "title": "Salmón al horno de Sean",
+    "ingredients": [
+      { "item": "salmón" },
+      { "quantity": "2", "unit": "cucharadas", "item": "salsa de soya" },
+      { "quantity": "1", "unit": "cucharada", "item": "aceite de oliva" },
+      { "quantity": "2", "unit": "cucharadas", "item": "mostaza con miel" }
+    ],
+    "steps": [
+      "Precalienta el horno a 200 °C.",
+      "Cubre una bandeja de horno con papel de aluminio o papel mantequilla y pon el salmón encima, con la piel hacia abajo.",
+      "En un bowl pequeño, mezcla la salsa de soya, el aceite de oliva y la mostaza con miel.",
+      "Con una cuchara, esparce la salsa sobre el salmón.",
+      "Hornea de 12 a 15 minutos, hasta que el salmón se desmenuce fácilmente con un tenedor.",
+      "Déjalo reposar un par de minutos y sírvelo."
+    ]
+  },
+  "createdAt": "2026-12-01",
+  "updatedAt": "2026-12-01"
+}
