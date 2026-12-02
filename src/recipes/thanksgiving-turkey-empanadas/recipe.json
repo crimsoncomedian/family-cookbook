@@ -10,7 +10,8 @@
     { "group": "Filling", "item": "gravy" },
     { "group": "Filling", "item": "cooking oil", "note": "for the pan, plus more for frying if you use fry dough" },
     { "group": "Dough and assembly", "item": "empanada dough", "note": "oven dough or fry dough" },
-    { "group": "Dough and assembly", "item": "shredded cheese" }
+    { "group": "Dough and assembly", "item": "shredded cheese" },
+    { "group": "Dough and assembly", "item": "egg", "note": "beaten, for brushing the oven empanadas" }
   ],
   "steps": [
     { "group": "Make the filling", "text": "Slice the onion. Heat a little oil in a large pan over medium-low heat, add the onion, and cook it, stirring often, for 20 to 25 minutes until soft and golden brown." },
@@ -18,7 +19,9 @@
     { "group": "Make the filling", "text": "Add the carrot pieces and the gravy and cook for a few more minutes, stirring, until the carrot softens a little. Let the filling cool for a few minutes." },
     { "group": "Fill the empanadas", "text": "Spoon some filling onto one half of each round of dough, leaving a border around the edge. Use less for a small empanada and more for a big one, but not so much that it will not close. Top the filling with cheese." },
     { "group": "Fill the empanadas", "text": "Fold the dough over the filling and press the edges together to close and seal each empanada." },
-    { "group": "Bake (oven dough)", "text": "Heat the oven to 400°F. Put the empanadas on a lined baking sheet and bake for 20 to 25 minutes, until golden brown." },
+    { "group": "Bake (oven dough)", "text": "Heat the oven to 400°F. Put the empanadas on a lined baking sheet." },
+    { "group": "Bake (oven dough)", "text": "Beat the egg and brush it over the dough of each empanada." },
+    { "group": "Bake (oven dough)", "text": "Bake for 20 to 25 minutes, until golden brown." },
     { "group": "Fry (fry dough)", "text": "Heat about 2 inches of oil in a deep pan to 350°F. Fry a few empanadas at a time for 3 to 4 minutes per side, until golden brown. Drain them on paper towels." }
   ],
   "notes": "The first time we made these, we cooked the turkey first and caramelized the onions after. Caramelizing the onions first, as written here, is probably more efficient.",
@@ -32,7 +35,8 @@
       { "group": "Relleno", "item": "salsa gravy" },
       { "group": "Relleno", "item": "aceite", "note": "para la sartén, y más para freír si usas masa para freír" },
       { "group": "Masa y armado", "item": "masa para empanadas", "note": "de horno o de freír" },
-      { "group": "Masa y armado", "item": "queso rallado" }
+      { "group": "Masa y armado", "item": "queso rallado" },
+      { "group": "Masa y armado", "item": "huevo", "note": "batido, para pintar las empanadas de horno" }
     ],
     "steps": [
       { "group": "Prepara el relleno", "text": "Corta la cebolla en pluma. Calienta un poco de aceite en una sartén grande a fuego medio-bajo, agrega la cebolla y cocínala, revolviendo seguido, de 20 a 25 minutos hasta que esté blanda y dorada." },
@@ -40,7 +44,9 @@
       { "group": "Prepara el relleno", "text": "Agrega la zanahoria y la salsa gravy y cocina unos minutos más, revolviendo, hasta que la zanahoria se ablande un poco. Deja enfriar el relleno por unos minutos." },
       { "group": "Arma las empanadas", "text": "Pon relleno sobre una mitad de cada disco de masa, dejando un borde libre. Usa menos para una empanada pequeña y más para una grande, pero no tanto como para que no se pueda cerrar. Cubre el relleno con queso." },
       { "group": "Arma las empanadas", "text": "Dobla la masa sobre el relleno y presiona los bordes para cerrar y sellar cada empanada." },
-      { "group": "Hornea (masa de horno)", "text": "Precalienta el horno a 200 °C. Pon las empanadas en una bandeja con papel para hornear y hornea de 20 a 25 minutos, hasta que estén doradas." },
+      { "group": "Hornea (masa de horno)", "text": "Precalienta el horno a 200 °C. Pon las empanadas en una bandeja con papel para hornear." },
+      { "group": "Hornea (masa de horno)", "text": "Bate el huevo y píntalo sobre la masa de cada empanada." },
+      { "group": "Hornea (masa de horno)", "text": "Hornea de 20 a 25 minutos, hasta que estén doradas." },
       { "group": "Fríe (masa para freír)", "text": "Calienta unos 5 cm de aceite en una olla honda a 175 °C. Fríe unas pocas empanadas a la vez, de 3 a 4 minutos por lado, hasta que estén doradas. Escúrrelas sobre papel absorbente." }
     ],
     "notes": "La primera vez que hicimos estas empanadas, cocinamos primero el pavo y después caramelizamos las cebollas. Caramelizar primero las cebollas, como está escrito aquí, probablemente es más eficiente."
