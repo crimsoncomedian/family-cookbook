@@ -19,7 +19,7 @@
     { "group": "Fill the empanadas", "text": "Put a spoonful of filling in the middle of each round of dough and top it with cheese." },
     { "group": "Fill the empanadas", "text": "Fold the dough over the filling and press the edges together to close and seal each empanada." },
     { "group": "Bake (oven dough)", "text": "Heat the oven to 400°F. Put the empanadas on a lined baking sheet and bake for 20 to 25 minutes, until golden brown." },
-    { "group": "Fry (fry dough)", "text": "Heat about 1 inch of oil in a deep pan to 350°F. Fry a few empanadas at a time for 3 to 4 minutes per side, until golden brown. Drain them on paper towels." }
+    { "group": "Fry (fry dough)", "text": "Heat about 2 inches of oil in a deep pan to 350°F. Fry a few empanadas at a time for 3 to 4 minutes per side, until golden brown. Drain them on paper towels." }
   ],
   "notes": "The first time we made these, we cooked the turkey first and caramelized the onions after. Caramelizing the onions first, as written here, is probably more efficient.",
   "es": {
@@ -41,7 +41,7 @@
       { "group": "Arma las empanadas", "text": "Pon una cucharada de relleno en el centro de cada disco de masa y cúbrelo con queso." },
       { "group": "Arma las empanadas", "text": "Dobla la masa sobre el relleno y presiona los bordes para cerrar y sellar cada empanada." },
       { "group": "Hornea (masa de horno)", "text": "Precalienta el horno a 200 °C. Pon las empanadas en una bandeja con papel para hornear y hornea de 20 a 25 minutos, hasta que estén doradas." },
-      { "group": "Fríe (masa para freír)", "text": "Calienta unos 2 cm de aceite en una olla honda a 175 °C. Fríe unas pocas empanadas a la vez, de 3 a 4 minutos por lado, hasta que estén doradas. Escúrrelas sobre papel absorbente." }
+      { "group": "Fríe (masa para freír)", "text": "Calienta unos 5 cm de aceite en una olla honda a 175 °C. Fríe unas pocas empanadas a la vez, de 3 a 4 minutos por lado, hasta que estén doradas. Escúrrelas sobre papel absorbente." }
     ],
     "notes": "La primera vez que hicimos estas empanadas, cocinamos primero el pavo y después caramelizamos las cebollas. Caramelizar primero las cebollas, como está escrito aquí, probablemente es más eficiente."
   },
