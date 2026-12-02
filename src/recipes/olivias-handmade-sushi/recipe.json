@@ -87,7 +87,8 @@
     },
     {
       "group": "To serve",
-      "item": "soy sauce"
+      "item": "soy sauce",
+      "note": "optional"
     },
     {
       "group": "To serve",
@@ -227,7 +228,8 @@
       },
       {
         "group": "Para servir",
-        "item": "salsa de soya"
+        "item": "salsa de soya",
+        "note": "opcional"
       },
       {
         "group": "Para servir",
