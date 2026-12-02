@@ -1,13 +1,37 @@
 {
-  "title": "Flash Pesto",
+  "title": "Kata's Flash Pesto",
   "contributor": "Kata",
-  "categories": ["sides"],
+  "categories": [
+    "sides"
+  ],
   "ingredients": [
-    { "quantity": "1", "unit": "cup", "item": "fresh basil", "note": "washed" },
-    { "quantity": "½", "unit": "cup", "item": "walnuts", "note": "optional" },
-    { "quantity": "½", "unit": "cup", "item": "olive oil" },
-    { "quantity": "½", "unit": "cup", "item": "milk" },
-    { "quantity": "½", "unit": "teaspoon", "item": "salt" }
+    {
+      "quantity": "1",
+      "unit": "cup",
+      "item": "fresh basil",
+      "note": "washed"
+    },
+    {
+      "quantity": "½",
+      "unit": "cup",
+      "item": "walnuts",
+      "note": "optional"
+    },
+    {
+      "quantity": "½",
+      "unit": "cup",
+      "item": "olive oil"
+    },
+    {
+      "quantity": "½",
+      "unit": "cup",
+      "item": "milk"
+    },
+    {
+      "quantity": "½",
+      "unit": "teaspoon",
+      "item": "salt"
+    }
   ],
   "steps": [
     "Put the basil in the blender.",
@@ -17,13 +41,35 @@
     "You can eat it with bread or spaghetti."
   ],
   "es": {
-    "title": "Flash Pesto",
+    "title": "Flash Pesto de Kata",
     "ingredients": [
-      { "quantity": "unos 30", "unit": "g", "item": "albahaca fresca", "note": "lavada" },
-      { "quantity": "60", "unit": "g", "item": "nueces", "note": "opcional" },
-      { "quantity": "120", "unit": "ml", "item": "aceite de oliva" },
-      { "quantity": "120", "unit": "ml", "item": "leche" },
-      { "quantity": "½", "unit": "cucharadita", "item": "sal" }
+      {
+        "quantity": "unos 30",
+        "unit": "g",
+        "item": "albahaca fresca",
+        "note": "lavada"
+      },
+      {
+        "quantity": "60",
+        "unit": "g",
+        "item": "nueces",
+        "note": "opcional"
+      },
+      {
+        "quantity": "120",
+        "unit": "ml",
+        "item": "aceite de oliva"
+      },
+      {
+        "quantity": "120",
+        "unit": "ml",
+        "item": "leche"
+      },
+      {
+        "quantity": "½",
+        "unit": "cucharadita",
+        "item": "sal"
+      }
     ],
     "steps": [
       "Pon la albahaca en la licuadora.",
@@ -34,5 +80,5 @@
     ]
   },
   "createdAt": "2026-11-24",
-  "updatedAt": "2026-11-25"
+  "updatedAt": "2026-12-01"
 }
