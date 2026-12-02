@@ -1,60 +1,286 @@
 {
   "title": "Olivia's Handmade Sushi",
   "contributor": "Sean",
-  "categories": ["main"],
+  "categories": [
+    "main"
+  ],
   "ingredients": [
-    { "group": "Rice", "quantity": "2", "unit": "cups", "item": "sushi rice" },
-    { "group": "Rice", "quantity": "2", "unit": "cups", "item": "water" },
-    { "group": "Rice", "quantity": "¼", "unit": "cup", "item": "rice vinegar" },
-    { "group": "Rice", "quantity": "2", "unit": "tablespoons", "item": "sugar" },
-    { "group": "Rice", "quantity": "1", "unit": "teaspoon", "item": "salt" },
-    { "group": "Rolls", "quantity": "6", "item": "nori sheets" },
-    { "group": "Rolls", "quantity": "½", "unit": "pound", "item": "salmon", "note": "sushi-grade" },
-    { "group": "Rolls", "quantity": "1", "item": "cucumber" },
-    { "group": "Rolls", "quantity": "4", "unit": "ounces", "item": "cream cheese" },
-    { "group": "To serve", "item": "soy sauce" },
-    { "group": "To serve", "item": "wasabi", "note": "optional" },
-    { "group": "To serve", "item": "pickled ginger", "note": "optional" }
+    {
+      "group": "Rice",
+      "quantity": "2",
+      "unit": "cups",
+      "item": "sushi rice"
+    },
+    {
+      "group": "Rice",
+      "quantity": "2",
+      "unit": "cups",
+      "item": "water"
+    },
+    {
+      "group": "Rice",
+      "quantity": "¼",
+      "unit": "cup",
+      "item": "rice vinegar"
+    },
+    {
+      "group": "Rice",
+      "quantity": "2",
+      "unit": "tablespoons",
+      "item": "sugar"
+    },
+    {
+      "group": "Rice",
+      "quantity": "1",
+      "unit": "teaspoon",
+      "item": "salt"
+    },
+    {
+      "group": "Rolls",
+      "quantity": "6",
+      "item": "nori sheets"
+    },
+    {
+      "group": "Fillings (pick your favorites)",
+      "quantity": "½",
+      "unit": "pound",
+      "item": "salmon",
+      "note": "optional, sushi-grade"
+    },
+    {
+      "group": "Fillings (pick your favorites)",
+      "quantity": "1",
+      "item": "cucumber",
+      "note": "optional"
+    },
+    {
+      "group": "Fillings (pick your favorites)",
+      "quantity": "4",
+      "unit": "ounces",
+      "item": "cream cheese",
+      "note": "optional"
+    },
+    {
+      "group": "Fillings (pick your favorites)",
+      "item": "avocado",
+      "note": "optional"
+    },
+    {
+      "group": "Fillings (pick your favorites)",
+      "item": "imitation crab",
+      "note": "optional"
+    },
+    {
+      "group": "Fillings (pick your favorites)",
+      "item": "cooked shrimp",
+      "note": "optional"
+    },
+    {
+      "group": "Fillings (pick your favorites)",
+      "item": "tuna",
+      "note": "optional, sushi-grade"
+    },
+    {
+      "group": "Fillings (pick your favorites)",
+      "item": "carrot",
+      "note": "optional"
+    },
+    {
+      "group": "To serve",
+      "item": "soy sauce"
+    },
+    {
+      "group": "To serve",
+      "item": "wasabi",
+      "note": "optional"
+    },
+    {
+      "group": "To serve",
+      "item": "pickled ginger",
+      "note": "optional"
+    }
   ],
   "steps": [
-    { "group": "Make the rice", "text": "Rinse the sushi rice in a bowl of cold water, swirling and draining it, until the water runs mostly clear." },
-    { "group": "Make the rice", "text": "Put the rice and 2 cups of water in a pot and bring it to a boil. Cover, turn the heat to low, and cook for 15 minutes. Take it off the heat and leave it covered for 10 minutes." },
-    { "group": "Make the rice", "text": "Stir the rice vinegar, sugar, and salt together until the sugar dissolves." },
-    { "group": "Make the rice", "text": "Spread the rice in a large bowl, pour the vinegar mixture over it, and fold it in gently. Let the rice cool to room temperature." },
-    { "group": "Roll", "text": "Cut the salmon and the cucumber into long, thin strips." },
-    { "group": "Roll", "text": "Put a sheet of nori shiny side down on the bamboo mat. With wet fingers, spread a thin layer of rice over the nori, leaving 1 inch bare along the top edge." },
-    { "group": "Roll", "text": "Lay a line of salmon, cucumber, and cream cheese across the rice, near the bottom edge." },
-    { "group": "Roll", "text": "Roll it up tightly with the bamboo mat, pressing gently as you go. Wet the bare edge of the nori to seal the roll." },
-    { "group": "Roll", "text": "Slice the roll into 6 to 8 pieces with a sharp, wet knife. Repeat with the rest of the nori." },
-    { "group": "Serve", "text": "Serve with soy sauce, wasabi, and pickled ginger." }
+    {
+      "group": "Make the rice",
+      "text": "Rinse the sushi rice in a bowl of cold water, swirling and draining it, until the water runs mostly clear."
+    },
+    {
+      "group": "Make the rice",
+      "text": "Put the rice and 2 cups of water in a pot and bring it to a boil. Cover, turn the heat to low, and cook for 15 minutes. Take it off the heat and leave it covered for 10 minutes."
+    },
+    {
+      "group": "Make the rice",
+      "text": "Stir the rice vinegar, sugar, and salt together until the sugar dissolves."
+    },
+    {
+      "group": "Make the rice",
+      "text": "Spread the rice in a large bowl, pour the vinegar mixture over it, and fold it in gently. Let the rice cool to room temperature."
+    },
+    {
+      "group": "Roll",
+      "text": "Choose your fillings and cut them into long, thin strips."
+    },
+    {
+      "group": "Roll",
+      "text": "Put a sheet of nori shiny side down on the bamboo mat. With wet fingers, spread a thin layer of rice over the nori, leaving 1 inch bare along the top edge."
+    },
+    {
+      "group": "Roll",
+      "text": "Lay a line of your fillings across the rice, near the bottom edge."
+    },
+    {
+      "group": "Roll",
+      "text": "Roll it up tightly with the bamboo mat, pressing gently as you go. Wet the bare edge of the nori to seal the roll."
+    },
+    {
+      "group": "Roll",
+      "text": "Slice the roll into 6 to 8 pieces with a sharp, wet knife. Repeat with the rest of the nori."
+    },
+    {
+      "group": "Serve",
+      "text": "Serve with soy sauce, wasabi, and pickled ginger."
+    }
   ],
   "es": {
     "title": "Sushi hecho a mano de Olivia",
     "ingredients": [
-      { "group": "Arroz", "quantity": "400", "unit": "g", "item": "arroz para sushi" },
-      { "group": "Arroz", "quantity": "480", "unit": "ml", "item": "agua" },
-      { "group": "Arroz", "quantity": "60", "unit": "ml", "item": "vinagre de arroz" },
-      { "group": "Arroz", "quantity": "2", "unit": "cucharadas", "item": "azúcar" },
-      { "group": "Arroz", "quantity": "1", "unit": "cucharadita", "item": "sal" },
-      { "group": "Rollos", "quantity": "6", "item": "láminas de alga nori" },
-      { "group": "Rollos", "quantity": "225", "unit": "g", "item": "salmón", "note": "apto para sushi" },
-      { "group": "Rollos", "quantity": "1", "item": "pepino" },
-      { "group": "Rollos", "quantity": "115", "unit": "g", "item": "queso crema" },
-      { "group": "Para servir", "item": "salsa de soya" },
-      { "group": "Para servir", "item": "wasabi", "note": "opcional" },
-      { "group": "Para servir", "item": "jengibre encurtido", "note": "opcional" }
+      {
+        "group": "Arroz",
+        "quantity": "400",
+        "unit": "g",
+        "item": "arroz para sushi"
+      },
+      {
+        "group": "Arroz",
+        "quantity": "480",
+        "unit": "ml",
+        "item": "agua"
+      },
+      {
+        "group": "Arroz",
+        "quantity": "60",
+        "unit": "ml",
+        "item": "vinagre de arroz"
+      },
+      {
+        "group": "Arroz",
+        "quantity": "2",
+        "unit": "cucharadas",
+        "item": "azúcar"
+      },
+      {
+        "group": "Arroz",
+        "quantity": "1",
+        "unit": "cucharadita",
+        "item": "sal"
+      },
+      {
+        "group": "Rollos",
+        "quantity": "6",
+        "item": "láminas de alga nori"
+      },
+      {
+        "group": "Rellenos (elige tus favoritos)",
+        "quantity": "225",
+        "unit": "g",
+        "item": "salmón",
+        "note": "opcional, apto para sushi"
+      },
+      {
+        "group": "Rellenos (elige tus favoritos)",
+        "quantity": "1",
+        "item": "pepino",
+        "note": "opcional"
+      },
+      {
+        "group": "Rellenos (elige tus favoritos)",
+        "quantity": "115",
+        "unit": "g",
+        "item": "queso crema",
+        "note": "opcional"
+      },
+      {
+        "group": "Rellenos (elige tus favoritos)",
+        "item": "palta",
+        "note": "opcional"
+      },
+      {
+        "group": "Rellenos (elige tus favoritos)",
+        "item": "kanikama",
+        "note": "opcional"
+      },
+      {
+        "group": "Rellenos (elige tus favoritos)",
+        "item": "camarones cocidos",
+        "note": "opcional"
+      },
+      {
+        "group": "Rellenos (elige tus favoritos)",
+        "item": "atún",
+        "note": "opcional, apto para sushi"
+      },
+      {
+        "group": "Rellenos (elige tus favoritos)",
+        "item": "zanahoria",
+        "note": "opcional"
+      },
+      {
+        "group": "Para servir",
+        "item": "salsa de soya"
+      },
+      {
+        "group": "Para servir",
+        "item": "wasabi",
+        "note": "opcional"
+      },
+      {
+        "group": "Para servir",
+        "item": "jengibre encurtido",
+        "note": "opcional"
+      }
     ],
     "steps": [
-      { "group": "Prepara el arroz", "text": "Enjuaga el arroz para sushi en un bowl con agua fría, revolviéndolo y escurriéndolo, hasta que el agua salga casi transparente." },
-      { "group": "Prepara el arroz", "text": "Pon el arroz y 480 ml de agua en una olla y llévala a hervor. Tapa, baja el fuego al mínimo y cocina por 15 minutos. Retira del fuego y deja tapado por 10 minutos." },
-      { "group": "Prepara el arroz", "text": "Mezcla el vinagre de arroz, el azúcar y la sal hasta que el azúcar se disuelva." },
-      { "group": "Prepara el arroz", "text": "Extiende el arroz en un bowl grande, vierte encima la mezcla de vinagre y revuelve con suavidad. Deja enfriar el arroz a temperatura ambiente." },
-      { "group": "Arma los rollos", "text": "Corta el salmón y el pepino en tiras largas y delgadas." },
-      { "group": "Arma los rollos", "text": "Pon una lámina de nori con el lado brillante hacia abajo sobre la esterilla de bambú. Con los dedos mojados, extiende una capa delgada de arroz sobre el nori, dejando 2 cm sin cubrir en el borde de arriba." },
-      { "group": "Arma los rollos", "text": "Pon una línea de salmón, pepino y queso crema sobre el arroz, cerca del borde de abajo." },
-      { "group": "Arma los rollos", "text": "Enrolla con firmeza usando la esterilla, apretando suavemente a medida que avanzas. Moja el borde sin arroz del nori para sellar el rollo." },
-      { "group": "Arma los rollos", "text": "Corta el rollo en 6 a 8 trozos con un cuchillo bien afilado y mojado. Repite con el resto del nori." },
-      { "group": "Sirve", "text": "Sirve con salsa de soya, wasabi y jengibre encurtido." }
+      {
+        "group": "Prepara el arroz",
+        "text": "Enjuaga el arroz para sushi en un bowl con agua fría, revolviéndolo y escurriéndolo, hasta que el agua salga casi transparente."
+      },
+      {
+        "group": "Prepara el arroz",
+        "text": "Pon el arroz y 480 ml de agua en una olla y llévala a hervor. Tapa, baja el fuego al mínimo y cocina por 15 minutos. Retira del fuego y deja tapado por 10 minutos."
+      },
+      {
+        "group": "Prepara el arroz",
+        "text": "Mezcla el vinagre de arroz, el azúcar y la sal hasta que el azúcar se disuelva."
+      },
+      {
+        "group": "Prepara el arroz",
+        "text": "Extiende el arroz en un bowl grande, vierte encima la mezcla de vinagre y revuelve con suavidad. Deja enfriar el arroz a temperatura ambiente."
+      },
+      {
+        "group": "Arma los rollos",
+        "text": "Elige tus rellenos y córtalos en tiras largas y delgadas."
+      },
+      {
+        "group": "Arma los rollos",
+        "text": "Pon una lámina de nori con el lado brillante hacia abajo sobre la esterilla de bambú. Con los dedos mojados, extiende una capa delgada de arroz sobre el nori, dejando 2 cm sin cubrir en el borde de arriba."
+      },
+      {
+        "group": "Arma los rollos",
+        "text": "Pon una línea de tus rellenos sobre el arroz, cerca del borde de abajo."
+      },
+      {
+        "group": "Arma los rollos",
+        "text": "Enrolla con firmeza usando la esterilla, apretando suavemente a medida que avanzas. Moja el borde sin arroz del nori para sellar el rollo."
+      },
+      {
+        "group": "Arma los rollos",
+        "text": "Corta el rollo en 6 a 8 trozos con un cuchillo bien afilado y mojado. Repite con el resto del nori."
+      },
+      {
+        "group": "Sirve",
+        "text": "Sirve con salsa de soya, wasabi y jengibre encurtido."
+      }
     ]
   },
   "createdAt": "2026-12-01",
