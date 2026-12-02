@@ -1,0 +1,34 @@
+{
+  "title": "Donna's Fried Egg",
+  "contributor": "Donna",
+  "categories": ["main"],
+  "ingredients": [
+    { "quantity": "1", "item": "egg" },
+    { "quantity": "1", "unit": "teaspoon", "item": "butter" }
+  ],
+  "steps": [
+    "Put a frying pan on the stove over medium-low heat.",
+    "Add the butter and swirl it around to coat the pan.",
+    "Crack the egg into the pan.",
+    "Put a lid on the pan and cook for 2 to 3 minutes, until the white is set. The yolk stays runny, so cook it a bit longer if you want it firm.",
+    "Slide the egg onto a plate.",
+    "Want more eggs? Make them one at a time."
+  ],
+  "es": {
+    "title": "Huevo frito de Donna",
+    "ingredients": [
+      { "quantity": "1", "item": "huevo" },
+      { "quantity": "1", "unit": "cucharadita", "item": "mantequilla" }
+    ],
+    "steps": [
+      "Pon una sartén en la cocina a fuego medio-bajo.",
+      "Agrega la mantequilla y muévela para cubrir toda la sartén.",
+      "Rompe el huevo y échalo en la sartén.",
+      "Tapa la sartén y cocina de 2 a 3 minutos, hasta que la clara esté cocida. La yema queda blanda; si la quieres firme, cocina un poco más.",
+      "Desliza el huevo a un plato.",
+      "¿Quieres más huevos? Prepáralos de uno en uno."
+    ]
+  },
+  "createdAt": "2026-12-01",
+  "updatedAt": "2026-12-01"
+}
